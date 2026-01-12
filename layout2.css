@@ -1,0 +1,29 @@
+.container>*{
+    border: 1px solid red;
+    margin: 5px;
+    background-color: blanchedalmond;
+    text-align: center;
+}
+header{
+    grid-area: header;
+}
+nav{
+    grid-area: nav;
+}
+.index{
+    grid-area: index;
+}
+main{
+    grid-area:main;
+}
+footer{
+    grid-area:footer;
+}
+.container{
+    display: grid;
+    grid-template-areas: 
+    "header header header header"
+    "nav nav nav nav"
+    "index main main main"
+    "footer footer footer footer"
+}
